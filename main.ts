@@ -1,0 +1,1 @@
+import fs from'fs';fs.readdirSync('/input').map(f=>fs.writeFileSync('/output/'+f.slice(0,-2)+'out',(''+fs.readFileSync('/input/'+f)).replace(/^\d+\n/,'').replace(/(.)\1*/g,(m,c)=>m.length+c)))
